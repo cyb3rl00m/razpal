@@ -72,6 +72,15 @@ wget https://github.com/cyb3rl00m/razpal/releases/download/v1.1.0/razpal_1.1.0_a
 sudo apt install ./razpal_1.1.0_all.deb
 ```
 
+Or build the package yourself:
+
+```bash
+git clone https://github.com/cyb3rl00m/razpal
+cd razpal
+sh packaging/build-deb.sh
+sudo apt install ./dist/razpal_1.1.0_all.deb
+```
+
 ## Install on CachyOS and Arch Linux
 
 **1. Install the headers of your kernel, then OpenRazer.** For the standard CachyOS kernel:
