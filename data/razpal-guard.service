@@ -1,0 +1,12 @@
+[Unit]
+Description=RazPal: keep the mouse settings chosen in RazPal
+After=openrazer-daemon.service
+
+[Service]
+ExecStart=/usr/bin/razpal guard
+Restart=on-failure
+RestartSec=5
+Nice=10
+
+[Install]
+WantedBy=default.target

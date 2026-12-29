@@ -1,0 +1,6 @@
+#!/usr/bin/python3
+import runpy
+import sys
+
+sys.path[0] = "/usr/lib/razpal"  # instead of the folder this file is in
+runpy.run_module("razpal", run_name="__main__", alter_sys=True)

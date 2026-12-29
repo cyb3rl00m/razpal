@@ -1,0 +1,9 @@
+[Desktop Entry]
+Type=Application
+Name=RazPal
+Comment=Manage Razer mice and find your best sensitivity
+Exec=razpal
+Icon=razpal
+Categories=Settings;HardwareSettings;
+Keywords=mouse;dpi;razer;sensitivity;polling;
+StartupWMClass=razpal
